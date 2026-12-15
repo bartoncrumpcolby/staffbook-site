@@ -35,6 +35,11 @@
   .btn.ghost{background:transparent;color:#0D5C45;border:1.5px solid #0D5C45}
   .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
   .note{font-size:13px;color:#6E6B57;margin-top:10px}
+  .peek{width:100%;border-collapse:collapse;margin:14px 0 0;background:#fff;border:1px solid #DDD9C8;border-radius:10px;overflow:hidden;border-spacing:0}
+  .peek th{background:#0D5C45;color:#F6F4EC;text-align:left;font-size:13.5px;font-weight:600;padding:9px 14px}
+  .peek th:last-child,.peek td:last-child{text-align:center;width:6em}
+  .peek td{font-size:15px;color:#21201A;padding:10px 14px;border-top:1px solid #E6E2D3;vertical-align:top}
+  .peek td:last-child{font-weight:700;font-size:17px;background:#EEF3EC;font-variant-numeric:tabular-nums}
   form.cap{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
   form.cap input[type=email]{font:inherit;font-size:15.5px;padding:13px 18px;border-radius:999px;border:1.5px solid #C9C4AE;background:#fff;min-width:260px}
   form.cap input[type=email]:focus{outline:2px solid #0D5C45;outline-offset:1px;border-color:#0D5C45}
@@ -64,8 +69,17 @@
   <div class="card">
     <h2 class="serif">What you get</h2>
     <p><strong>The workbook.</strong> Ten tabs that do real work by themselves:</p>
-    <img src="/pack/annex-a-preview.jpg" alt="The Annex A staffing tab, filled in: each of Ofsted's staffing questions with its answer worked out from the staff list" width="1175" height="1469" style="width:100%;height:auto;border:1px solid #DDD9C8;border-radius:10px;margin:14px 0 18px" loading="lazy">
-      <p class="note"><a href="/pack/annex-a-preview.jpg" class="hit">Open the preview full size</a></p>
+    <table class="peek" aria-label="Five of Ofsted's staffing questions, with example answers the workbook worked out">
+      <thead><tr><th scope="col">Ofsted asks</th><th scope="col">Answer</th></tr></thead>
+      <tbody>
+        <tr><td>Number of new staff in a care role since the last full inspection</td><td>2</td></tr>
+        <tr><td>Number of staff in a care role who have left since the last full inspection</td><td>1</td></tr>
+        <tr><td>How many times have agency or other non-permanent staff been used in a care role since the full inspection?</td><td>7</td></tr>
+        <tr><td>Number of staff in a care role with a level 3 diploma or equivalent</td><td>2</td></tr>
+        <tr><td>Number of all staff with valid first-aid qualification</td><td>6</td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin:8px 0 18px">Example answers, worked out by the workbook. You type your staff list once and every staffing question on the form fills itself in. <a href="/pack/annex-a-preview.jpg" class="hit">See the whole tab</a></p>
       <ul>
       <li><strong>The Annex A staffing answers</strong>. Ofsted asks for exact staffing numbers on notice of a full inspection: new starters and leavers, agency shifts and agency people, part time, level 3, regulation 32, first aid, vacancies. Type your staff list once and Section 7 answers itself, question by question under the form's own numbers (form of 1 April 2026).</li>
         <li><strong>Training matrix</strong> with instant answers. Type the date a course was done and the cell next to it fills in the expiry and turns green, amber or red by itself.</li>
