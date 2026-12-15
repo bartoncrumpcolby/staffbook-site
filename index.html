@@ -313,7 +313,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;font-size:14.5px;col
     <li><b>No child records</b>No care notes, daily logs or placement plans.</li>
     <li><b>A data agreement first</b>Signed before any of your data comes in.</li>
     <li><b>Staffbook Ltd</b><a href="https://find-and-update.company-information.service.gov.uk/company/17402902">Companies House 17402902</a></li>
-    <li><b>Colby Barton-Crump, Director</b><a href="mailto:colby@staffbook.co.uk">colby@staffbook.co.uk</a></li>
+    <li><b>Colby Barton-Crump, Director</b><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></li>
   </ul>
 </div>
 
@@ -484,7 +484,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;font-size:14.5px;col
         <p>You see every home in one place, and each home on its own. The price is per home.</p>
       </details>
     </div>
-    <p class="faq-foot">Anything else, write to <a href="mailto:colby@staffbook.co.uk">colby@staffbook.co.uk</a>. Colby, the director, answers himself.</p>
+    <p class="faq-foot">Anything else, write to <a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a>. Colby, the director, answers himself.</p>
   </div>
 </section>
 
@@ -518,7 +518,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;font-size:14.5px;col
         <a href="https://staffbook.co.uk/privacy/">Privacy</a>
         <a href="https://staffbook.co.uk/pack/">Free pack</a>
         <a href="https://app.staffbook.co.uk">Sign in</a>
-        <a href="mailto:colby@staffbook.co.uk">colby@staffbook.co.uk</a>
+        <a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a>
       </nav>
     </div>
     <p class="legal">Staffbook Ltd, registered in England and Wales, company no. 17402902. 82A James Carter Road, Mildenhall IP28 7DE. ICO registration ZC227838. Director: Colby Barton-Crump.</p>
@@ -583,14 +583,14 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;font-size:14.5px;col
         btn.disabled = false;
         btn.textContent = label;
         if (note) {
-          note.textContent = 'That did not send. Write to colby@staffbook.co.uk, or ';
+          note.textContent = 'That did not send. Write to hello@staffbook.co.uk, or ';
           const a = document.createElement('a');
-          a.href = 'mailto:colby@staffbook.co.uk?subject=' +
+          a.href = 'mailto:hello@staffbook.co.uk?subject=' +
             encodeURIComponent('A look at Staffbook') + '&body=' +
             encodeURIComponent('My email: ' + em + '\nMy home or group: \nA good time to call: ');
           a.textContent = 'open a prefilled email';
           note.append(a, '.');
-          navigator.clipboard?.writeText('colby@staffbook.co.uk')
+          navigator.clipboard?.writeText('hello@staffbook.co.uk')
             .then(() => { note.append(' The address is on your clipboard.'); })
             .catch(() => {});
         }
