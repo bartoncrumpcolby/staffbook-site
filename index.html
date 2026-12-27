@@ -11,7 +11,7 @@
 <meta property="og:description" content="Staff files, training and inspection records for children’s homes, in one place, with what is late at the top.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://staffbook.co.uk/">
-<meta property="og:image" content="https://staffbook.co.uk/img/og.png">
+<meta property="og:image" content="https://staffbook.co.uk/img/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Staffbook">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Staffbook: run your children’s home from one system">
 <meta name="twitter:description" content="Staff files, training and inspection records for children’s homes, in one place, with what is late at the top.">
-<meta name="twitter:image" content="https://staffbook.co.uk/img/og.png">
+<meta name="twitter:image" content="https://staffbook.co.uk/img/og.png?v=2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite",
@@ -33,9 +33,9 @@
   "name":"Staffbook",
   "applicationCategory":"BusinessApplication",
   "operatingSystem":"Web",
-  "description":"Staff compliance software for children's homes: training and DBS renewals, safer recruitment checks, supervisions, policy sign-off and premises checks.",
+  "description":"Software for children's homes: staff files, training, DBS renewals, safer recruitment, supervisions and inspection records.",
   "url":"https://staffbook.co.uk/",
-  "image":"https://staffbook.co.uk/img/og.png",
+  "image":"https://staffbook.co.uk/img/og.png?v=2",
   "publisher":{"@id":"https://staffbook.co.uk/#org"}},
  {"@type":"Organization",
   "@id":"https://staffbook.co.uk/#org",
@@ -43,7 +43,6 @@
   "legalName":"Staffbook Ltd",
   "url":"https://staffbook.co.uk/",
   "logo":{"@type":"ImageObject","url":"https://staffbook.co.uk/icon-512.png","width":512,"height":512},
-  "foundingDate":"2026",
   "email":"hello@staffbook.co.uk",
   "identifier":{"@type":"PropertyValue","name":"Companies House number","value":"17402902"},
   "address":{"@type":"PostalAddress","streetAddress":"82A James Carter Road","addressLocality":"Mildenhall","postalCode":"IP28 7DE","addressCountry":"GB"},
@@ -55,10 +54,9 @@
 ]}
 </script>
 <link rel="icon" type="image/svg+xml" href="/brand/staffbook-favicon.svg?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=2">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preload" href="/fonts/a/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/a/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/a/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -285,7 +283,7 @@ html:not(.js) .win{grid-template-columns:minmax(0,1fr)}html:not(.js) .rail{paddi
 address{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);max-width:25em;font-style:normal;line-height:1.45}
 address span{display:block;color:var(--ink-2);font-size:16.5px}address a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-underline-offset:4px;text-decoration-thickness:1px}
 .trap{position:absolute;left:-9999px}
-.said:empty{display:none}.said{margin-top:12px}
+.said{margin-top:12px}.said:empty{margin:0}
 .or{margin-top:14px;font-size:16.5px;color:var(--ink-2)}
 .or a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px;text-decoration-thickness:1px}
 .news{display:none}
@@ -325,7 +323,7 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
 @media(max-width:640px){
   :root{--gap:58px}
   .win,.trail,.card{box-shadow:0 0 0 1px rgba(23,32,28,.09),0 24px 40px -34px rgba(16,48,36,.4)}
-  html{scroll-padding-top:20px}
+  html{scroll-padding-top:76px}
   .top{position:static}.top .wrap{height:60px}.top .wide{display:none!important}.top nav{margin-right:-10px}.top nav a:not(.btn){padding:0 10px}
   .lede{padding-top:8px;gap:12px}
   h1{font-size:clamp(39px,11.3vw,50px);line-height:1.02}
@@ -488,11 +486,11 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   .lede{padding-top:36px}
   h1{font-size:clamp(35px,10vw,42px);line-height:1.07;letter-spacing:-.026em}
   .lede p{margin-top:16px;font-size:17px;line-height:1.5}
-  .acts{flex-direction:row;gap:10px;margin-top:24px}
+  .acts{flex-flow:row wrap;gap:10px;margin-top:24px}
   .acts .btn,.acts .btn.quiet{flex:none;width:auto;min-height:46px;padding:0 20px;font-size:15.5px;border-radius:9px}
   .acts .btn.quiet{box-shadow:inset 0 0 0 1px var(--line)}
   .win{margin-top:44px;padding:24px var(--gutter) 36px;gap:12px}
-  .tabs{grid-auto-rows:36px;padding:3px;border-radius:10px}.tabs::before{inset:3px auto 3px 3px;width:calc((100% - 6px)/3);border-radius:8px}
+  .tabs{grid-auto-rows:minmax(44px,auto);padding:3px;border-radius:10px}.tabs::before{inset:3px auto 3px 3px;width:calc((100% - 6px)/3);border-radius:8px}
   .tab{min-height:0}.tab b{font-size:13.5px}
   .stage{border-radius:14px}
   .phead{padding:15px 16px 13px;gap:11px}.phead .av{width:34px;height:34px;font-size:12px}
@@ -516,7 +514,28 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   .faq{margin-top:20px}.faq summary{min-height:58px;padding:12px 0;font-size:16px}.faq details p{font-size:15px;padding-bottom:18px}
   .card{padding:52px var(--gutter);gap:24px}
   .field input[type=email]{min-height:48px;border-radius:9px;font-size:16px}.field .btn{min-height:48px;border-radius:9px;font-size:15.5px;margin-top:10px}
-  footer{padding:36px 0 40px}footer nav{margin-top:14px}footer nav a{min-height:42px;font-size:15px}footer p{margin-top:18px;font-size:13px}
+  footer{padding:36px 0 40px}footer nav{margin-top:14px}footer nav a{min-height:44px;font-size:15px}footer p{margin-top:18px;font-size:13px}
+}
+
+/* ================= After the audit of 27 December ================= */
+.example{margin-top:16px;font-size:14.5px;color:var(--ink-3)}
+.btn[aria-disabled=true]{opacity:.6}
+.top .btn{position:relative}.top .btn::after{content:"";position:absolute;inset:-4px 0}
+.quad dd,.soon .soft{text-wrap:pretty}
+/* A phone with its text twice the size has room for half as much. */
+@media(max-width:300px){
+  :root{--gutter:14px}
+  h1{font-size:26px}.h2,.say{font-size:23px}
+  .top{position:static}.top .wrap{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.top nav{margin:0 0 0 -10px}
+  .btn{white-space:normal;text-align:center;line-height:1.2}
+  .tabs{grid-template-columns:minmax(0,1fr)}.tabs::before{display:none}.tab[aria-selected=true]{background:#fff}
+  .phead,.row summary,.course summary,.p1 li{flex-wrap:wrap}
+  footer nav{grid-template-columns:minmax(0,1fr)}
+}
+@media(forced-colors:active){
+  .btn,.tab,.pill{border:1px solid}
+  .tab[aria-selected=true]{outline:2px solid Highlight;outline-offset:-2px}
+  #logo path{fill:CanvasText}
 }
 </style>
 </head>
@@ -585,9 +604,9 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
               <dl class="facts"><div><dt>Signed off</dt><dd>113 of 116</dd></div><div><dt>Left to sign</dt><dd class="t-due">3</dd></div><div><dt>Waiting on</dt><dd>Priya Okafor</dd></div></dl></div>
           </details>
           <details class="row">
-            <summary><span class="what"><b>Supervision</b><span>Last held 24 Nov 2026</span></span><span class="who"><span class="av" aria-hidden="true">PO</span>Priya Okafor</span><span class="st ok">Next by 5 Jan</span><svg aria-hidden="true"><use href="#chev"/></svg></summary>
+            <summary><span class="what"><b>Supervision</b><span>Last one 24 Nov 2026</span></span><span class="who"><span class="av" aria-hidden="true">PO</span>Priya Okafor</span><span class="st ok">Next by 5 Jan</span><svg aria-hidden="true"><use href="#chev"/></svg></summary>
             <div class="sheet"><div class="bar1"><h3 tabindex="-1">Supervision</h3><button class="shut" aria-label="Close"><svg><use href="#x"/></svg></button></div>
-              <dl class="facts"><div><dt>Last held</dt><dd>24 Nov 2026</dd></div><div><dt>With</dt><dd>Priya Okafor</dd></div><div><dt>Next by</dt><dd>5 Jan 2027</dd></div></dl></div>
+              <dl class="facts"><div><dt>Last one</dt><dd>24 Nov 2026</dd></div><div><dt>With</dt><dd>Priya Okafor</dd></div><div><dt>Next by</dt><dd>5 Jan 2027</dd></div></dl></div>
           </details>
           <details class="row">
             <summary><span class="what"><b>Enhanced DBS</b><span>Renewal 7 Jan 2028</span></span><span class="who"></span><span class="st ok">Recorded</span><svg aria-hidden="true"><use href="#chev"/></svg></summary>
@@ -652,7 +671,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
           <details class="row">
             <summary><span class="what"><b>Regulation 44 reports</b><span>12 of 12 months</span></span><span class="who"></span><span class="st ok">Ready</span><svg aria-hidden="true"><use href="#chev"/></svg></summary>
             <div class="sheet"><div class="bar1"><h3 tabindex="-1">Regulation 44 reports</h3><button class="shut" aria-label="Close"><svg><use href="#x"/></svg></button></div>
-              <dl class="facts"><div><dt>State</dt><dd>Ready</dd></div><div><dt>Reports held</dt><dd>12 of 12 months</dd></div></dl></div>
+              <dl class="facts"><div><dt>State</dt><dd>Ready</dd></div><div><dt>Reports in</dt><dd>12 of 12 months</dd></div></dl></div>
           </details>
           <details class="row">
             <summary><span class="what"><b>Statement of purpose</b><span>Review in date</span></span><span class="who"></span><span class="st ok">Ready</span><svg aria-hidden="true"><use href="#chev"/></svg></summary>
@@ -664,6 +683,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
       <div class="scrim"></div>
     </div>
   </div>
+  <p class="example">Example home. All names and records are made up.</p>
 </section>
 
 <section class="sec wrap">
@@ -674,7 +694,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
     <div><dt>When was their last supervision?</dt><dd>Who is due, who is late, and each record.</dd></div>
     <div><dt>Where are your Regulation 44 reports?</dt><dd>In one place, with Regulation 45 reviews.</dd></div>
   </dl>
-  <p class="soft pack">The evidence pack puts staff records in one download, for one person or the whole home.</p>
+  <p class="soft pack">The evidence pack puts staff records in one download, for one person or your whole organisation.</p>
   <div class="folder" role="img" aria-label="The evidence pack for Willow House: staff list, DBS and training, safer recruitment, supervisions.">
     <div class="paper p3"></div><div class="paper p2"></div>
     <div class="paper p1">
@@ -701,11 +721,11 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
     <div>
       <h2 class="h2">Your records stay yours</h2>
       <dl class="quad">
-        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.200-7-11.500A7 7 0 0 1 19 9.500C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg></i><dt>Held in the UK</dt><dd>Your records are stored on UK servers.</dd></div>
-        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.200"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></i><dt>Walled off</dt><dd>No organisation can see another’s records.</dd></div>
-        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v5l3.200 2"/><circle cx="12" cy="12" r="8.500"/></svg></i><dt>A trail nobody can edit</dt><dd>Every change is dated and kept.</dd></div>
+        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.200-7-11.500A7 7 0 0 1 19 9.500C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg></i><dt>Stored in the UK</dt><dd>The database and files are in London.</dd></div>
+        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.200"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></i><dt>Separate</dt><dd>No organisation can see another’s records.</dd></div>
+        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v5l3.200 2"/><circle cx="12" cy="12" r="8.500"/></svg></i><dt>A trail nobody can edit</dt><dd>Entries are dated and cannot be edited or deleted.</dd></div>
         <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.500h7l4 4V20.500H7Z"/><path d="M14 3.500v4h4M10 12.500h5M10 16h5"/></svg></i><dt>A data agreement</dt><dd>Signed before any of your data comes in.</dd></div>
-        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.500 10.800L12 15.300l4.500-4.500M5 20h14"/></svg></i><dt>Yours to take</dt><dd>Export everything, any time.</dd></div>
+        <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.500 10.800L12 15.300l4.500-4.500M5 20h14"/></svg></i><dt>Yours to take</dt><dd>Export staff records and evidence at any time.</dd></div>
         <div><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500l7 2.800v5c0 4.600-3 7.800-7 9.200-4-1.400-7-4.600-7-9.200v-5Z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg></i><dt>ICO registered</dt><dd>Number ZC227838.</dd></div>
       </dl>
       <a class="go" href="/compliance/">Security in full <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -723,8 +743,8 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 </section>
 
 <section class="wrap"><div class="soon">
-  <h2 class="say"><em>Made with a children’s home.</em> Children’s records and <span class="nb">ready-made</span> forms are coming soon.</h2>
-  <div class="foot"><p class="soft">We are building them with a children’s home now. The staff side is here today.</p>
+  <h2 class="say">Children’s records and <span class="nb">ready-made</span> forms are coming soon.</h2>
+  <div class="foot"><p class="soft">The staff side is ready to use now, on its own or beside the care system you have.</p>
   <a class="go" href="#tell-me">Tell me when it is ready <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </div></section>
 
@@ -733,10 +753,12 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
     <h2 class="h2">Common questions</h2>
     <div class="faq">
       <details><summary>Will Ofsted accept it?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>The evidence pack holds the same records you would show from folders, dated and signed. Staffbook is a way to keep and show your records. It does not change what Ofsted asks for.</p></details>
-      <details><summary>How do our spreadsheets get in?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Send us what you keep today. Your names, courses and dates come across, and we help you move in.</p></details>
+      <details><summary>Does it work for a group?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Yes. All your homes are in one account, and the Responsible Individual sees every home.</p></details>
+      <details><summary>What else does it cover?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Rotas, policies, the home’s checks, petty cash and complaints are included, beside staff files, training, supervisions and safer recruitment.</p></details>
+      <details><summary>How do our spreadsheets get in?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Send us your staff list, training records and supervision dates. We help you bring them in, and you check them before they count.</p></details>
       <details><summary>Can we keep our care system?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Yes. The staff side works on its own, beside the system you use now. You choose if and when to add children’s records.</p></details>
-      <details><summary>Can staff see each other’s records?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>No. A support worker sees their own file, their own tasks and the published rota. Everything else needs a manager login.</p></details>
-      <details><summary>What is the contract?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>It runs month to month. Cancel any month and take all your data with you.</p></details>
+      <details><summary>Can staff see each other’s records?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>No. A support worker sees their own file and tasks, with the rota, policies and checks for the home. A senior also sees training, supervisions and tasks for the support workers. Personnel files are for managers and the Responsible Individual.</p></details>
+      <details><summary>What is the contract?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>It runs month to month, with no minimum term. You can cancel in any month, and we return your records to you before they are deleted.</p></details>
     </div>
   </div>
 </section>
@@ -745,14 +767,14 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   <div class="card" id="tell-me">
     <div>
       <h2 class="h2"><span class="demo">See it for yourself</span><span class="news">Hear when it is ready</span></h2>
-      <p class="soft demo">A short call, on screen, with your questions answered.</p>
+      <p class="soft demo">We reply by email to arrange a time. The demo is on screen, and your colleagues are welcome.</p>
       <p class="soft news">We will write to you when children’s records are ready to use.</p>
-      <address><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a><span>Staffbook Ltd, company no. 17402902</span></address>
+      <address><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></address>
     </div>
     <div>
       <form class="field" method="post" action="https://app.staffbook.co.uk/api/lead">
         <label for="email">Work email</label>
-        <input id="email" type="email" name="email" autocomplete="email" required>
+        <input id="email" type="email" name="email" autocomplete="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
         <input type="hidden" name="topic" value="demo">
         <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" type="submit"><span class="demo">Book a demo</span><span class="news">Tell me when it is ready</span></button>
@@ -768,7 +790,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 <footer><div class="wrap">
   <a class="brand" href="#top" aria-label="Staffbook, top of the page"><svg><use href="#logo"/></svg></a>
   <nav aria-label="Footer"><a href="/compliance/">Security</a><a href="/privacy/">Privacy</a><a href="/pack/">Free pack</a><a href="https://app.staffbook.co.uk">Sign in</a><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></nav>
-  <p>Staffbook Ltd, registered in England and Wales, company no. 17402902. 82A James Carter Road, Mildenhall IP28 7DE. ICO registration ZC227838.</p>
+  <p>Staffbook Ltd. Registered in England and Wales, company no. 17402902. Registered office: 82A James Carter Road, Mildenhall, IP28 7DE.</p>
 </div></footer>
 
 <div class="dock"><a class="btn" href="#book">Book a demo</a></div>
@@ -777,6 +799,18 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 (() => {
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const still = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* The example is written for 15 December 2026. Its dates move along with the calendar, so "12 days late" stays true. */
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], DAY = 864e5, now = new Date();
+  const on = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 11, 15)) / DAY);
+  if (on > 0) $$('#win, .trail, .folder').forEach((box) => {
+    const words = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+    while (words.nextNode()) words.currentNode.data = words.currentNode.data.replace(/\b(\d{1,2}) ([A-Z][a-z]{2})(?: (\d{4}|\d{2})\b)?/g, (all, d, m, y) => {
+      const month = months.indexOf(m); if (month < 0) return all;
+      const to = new Date(Date.UTC(y ? (y.length === 2 ? 2000 + +y : +y) : month < 6 ? 2027 : 2026, month, +d) + on * DAY), year = String(to.getUTCFullYear());
+      return `${to.getUTCDate()} ${months[to.getUTCMonth()]}${y ? ' ' + year.slice(-y.length) : ''}`;
+    });
+  });
 
   /* The three screens */
   const tabs = $$('.tab'), list = $('.tabs'), stage = $('.stage');
@@ -846,25 +880,25 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
     said.textContent = text;
     if (!href) return;
     const a = document.createElement('a'); a.href = href; a.textContent = words;
-    if (href.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
     said.append(' ', a);
   };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (send.disabled) return;
+    if (send.getAttribute('aria-disabled')) return;
     const email = form.elements.email.value, about = form.elements.topic.value;
-    send.disabled = true; send.textContent = 'Sending'; say('');
-    let ok = false;
+    send.setAttribute('aria-disabled', 'true'); send.textContent = 'Sending'; say('');
+    let ok = false, wrong = false;
     try {
-      const stop = new AbortController(), late = setTimeout(() => stop.abort(), 7000);
+      const stop = new AbortController(), late = setTimeout(() => stop.abort(), 15000);
       const res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, topic: about, company: form.elements.company.value }), signal: stop.signal });
-      clearTimeout(late); ok = res.ok;
+      clearTimeout(late); ok = res.ok; wrong = res.status === 400;
     } catch {}
-    send.disabled = false; send.replaceChildren(...label);
+    send.removeAttribute('aria-disabled'); send.replaceChildren(...label);
+    if (wrong) { form.elements.email.focus(); return say('Check the email address, then try again.'); }
     if (!ok) return say('That did not send. Write to', 'mailto:hello@staffbook.co.uk?subject=' + encodeURIComponent(about === 'demo' ? 'Book a demo' : 'Children’s records'), 'hello@staffbook.co.uk');
     form.reset(); topic();
     if (about !== 'demo') return say('Thank you. We will email you when it is ready.');
-    say('Thank you. We will reply to ' + email + ' today.', 'https://calendar.app.google/ZttqPb2fvUJPDG2o7', 'Or pick a time now');
+    say('Thank you. We will reply to ' + email + ' to arrange a time.');
   });
 
   /* Header line, and the phone's Book a demo bar */
@@ -884,6 +918,6 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { line.classList.add('drawn'); o.disconnect(); } }), { threshold: .35 }).observe(line);
 })();
 </script>
-<script data-goatcounter="https://ordane.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://ordane.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -1,113 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Staffbook holds and protects staff data | Staffbook</title>
-<meta name="description" content="How Staffbook holds and protects staff compliance data for children's homes: tenant isolation in the database, an append-only audit trail, private file storage, and the boundaries the system refuses to cross.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Security and data protection | Staffbook</title>
+<meta name="description" content="What Staffbook keeps, who can see it, how it is protected and where it is stored.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://staffbook.co.uk/compliance/">
-<meta property="og:title" content="How Staffbook holds and protects staff data">
-<meta property="og:description" content="How Staffbook holds and protects staff compliance data, for the person who asks how it is built before they ask what it costs.">
-<meta property="og:url" content="https://staffbook.co.uk/compliance/">
+<meta property="og:title" content="Security and data protection | Staffbook">
+<meta property="og:description" content="What Staffbook keeps, who can see it, how it is protected and where it is stored.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://staffbook.co.uk/img/og.png">
+<meta property="og:url" content="https://staffbook.co.uk/compliance/">
+<meta property="og:image" content="https://staffbook.co.uk/img/og.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Staffbook">
+<meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How Staffbook holds and protects staff data">
 <link rel="icon" type="image/svg+xml" href="/brand/staffbook-favicon.svg?v=2">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="/fonts/fonts.css">
-<style>
-  html,body{margin:0;padding:0;background:#F6F4EC}
-  body{font-family:'Instrument Sans','Helvetica Neue',sans-serif;color:#21201A;-webkit-font-smoothing:antialiased}
-  a{color:#0D5C45;text-decoration:none}
-  a:hover{color:#0A4735}
-  ::selection{background:#DCEAD9}
-  .serif{font-family:'Newsreader',Georgia,serif;font-weight:500}
-  .mono{font-family:'JetBrains Mono',monospace}
-  .wrap{max-width:760px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
-  .navbar{position:sticky;top:0;z-index:60;background:rgba(246,244,236,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(216,212,194,.55)}
-  .navin{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:14px clamp(20px,4vw,40px)}
-  .item{padding:16px 0;border-bottom:1px solid #E5E1D3}
-  .item:last-child{border-bottom:none}
-  .item b{display:block;font-size:16px}
-  .item p{margin:5px 0 0;font-size:14.5px;color:#5C594B;line-height:1.6;text-wrap:pretty}
-  h2{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px;letter-spacing:-.015em;margin:52px 0 4px}
-  .sub{font-size:14px;color:#6E6B57;margin:0 0 8px;line-height:1.6}
-  /* a 44px tap area around small links, without moving anything */
-  .hit{position:relative}
-  .hit::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;min-height:100%;transform:translateY(-50%)}
-</style>
+<link rel="preload" href="/fonts/a/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/a/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<div class="navbar">
-  <nav class="navin" aria-label="Main">
-    <a href="/" class="hit" style="display:flex;align-items:center"><img src="/brand/staffbook-logo.svg" width="122" height="25" alt="Staffbook"></a>
-    <a href="/#book" class="hit" style="background:#0D5C45;color:#F6F4EC;font-weight:600;border-radius:999px;font-size:14px;padding:9px 18px">Book a look</a>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
+  <nav aria-label="Main">
+    <a class="wide" href="/compliance/" aria-current="page">Security</a>
+    <a class="wide" href="/#questions">Questions</a>
+    <a class="in" href="https://app.staffbook.co.uk">Sign in</a>
+    <a class="btn" href="/#book">Book a demo</a>
   </nav>
-</div>
+</div></header>
 
-<main class="wrap" style="padding-top:64px;padding-bottom:90px">
-  <h1 class="serif" style="font-size:clamp(34px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0">Security and data.</h1>
+<main id="main" tabindex="-1">
+<section class="wrap title">
+  <h1>Security and data protection</h1>
+  <p>What Staffbook keeps, who can see it, how it is protected and where it is stored.</p>
+</section>
 
-  <h2>What it holds, and what it does not</h2>
-  <p class="sub">The boundaries are structural. They are not settings.</p>
-  <div>
-    <div class="item"><b>Staff and premises only</b><p>Training and DBS renewals, the Schedule 2 recruitment checklist, supervisions, rotas, the home&rsquo;s own checks, tasks and the audit trail. The working file for the people and the building.</p></div>
-    <div class="item"><b>No child records today</b><p>There is no child record in Staffbook today and no field for one, so trying it puts no young person&rsquo;s data anywhere new. Children&rsquo;s records are coming as a separate part. You choose if and when to add it.</p></div>
-    <div class="item"><b>No DBS content</b><p>Certificate number, dates and status. There is nowhere to type what a disclosure says, on purpose.</p></div>
-    <div class="item"><b>Sealed records</b><p>Disciplinary and safeguarding records about staff open to the Responsible Individual only, behind a fresh password check, and every open is written to the audit trail.</p></div>
-    <div class="item"><b>Pay stays private</b><p>A support worker sees their own record and the published rota. Each person can see their own pay. Everyone&rsquo;s pay is visible to the Responsible Individual and nobody else, enforced in the database rather than promised in a policy.</p></div>
+<section class="wrap part">
+  <div class="split">
+    <h2>What Staffbook keeps</h2>
+    <dl class="list">
+      <div><dt>Staff and home records</dt><dd>Training, DBS renewals, safer recruitment, supervisions, rotas, the home’s checks, policies, complaints, Regulation 44 and 45 records, tasks and the audit trail.</dd></div>
+      <div><dt>DBS</dt><dd>The certificate number, dates and status. Staffbook does not keep the certificate or what it says.</dd></div>
+      <div><dt>Children’s records</dt><dd>There are no care records in Staffbook. The one thing that relates to a child is a home’s own money pot for a young person, which is named by initials only. Children’s records are coming soon as a separate part, and you choose whether to add it.</dd></div>
+    </dl>
   </div>
+</section>
 
-  <h2>How it is protected</h2>
-  <div>
-    <div class="item"><b>One provider cannot see another</b><p>Every table in the database carries row level security scoped to your organisation. The screens are a convenience; the database is the control. Even a bug in a page cannot cross the boundary, because the boundary is not in the pages.</p></div>
-    <div class="item"><b>The walls are tested, not trusted</b><p>An automated suite signs in as different providers and different roles and tries to read across the boundary: a support worker into manager screens, one organisation into another. A change does not ship unless every attempt fails.</p></div>
-    <div class="item"><b>Files are private by default</b><p>Certificates and documents live in private storage. Opening one issues a link that dies after sixty seconds, and the open is logged against the person who did it.</p></div>
-    <div class="item"><b>An audit trail nobody can edit</b><p>Append only. There is no edit and no delete, for anyone, including the owner of the organisation. That is what makes it worth showing an inspector.</p></div>
-    <div class="item"><b>Encrypted and locked down</b><p>Everything travels over HTTPS, enforced for a year at a time in the browser itself. The app cannot be framed inside another site, and nothing in it is allowed to appear in a search engine.</p></div>
-    <div class="item"><b>Backed up daily</b><p>The database is backed up every day on managed infrastructure, so a mistake is a restore rather than a rebuild.</p></div>
-    <div class="item"><b>Keys stay server side</b><p>No privileged key is ever sent to a browser. The scheduled jobs that send reminder emails carry their own secret and can do nothing else.</p></div>
-    <div class="item"><b>Sign-in takes itself seriously</b><p>Passwords are handled by the platform&rsquo;s authentication system and never pass through Staffbook&rsquo;s own code. Multi-factor authentication is there for every account, and the sealed section asks for the password again even inside a signed-in session.</p></div>
+<section class="wrap part">
+  <div class="split">
+    <h2>Who can see what</h2>
+    <dl class="list">
+      <div><dt>Your organisation is separate</dt><dd>Each organisation’s records are separated in the database itself, not only on the screen. No organisation can read another’s.</dd></div>
+      <div><dt>Support workers and seniors</dt><dd>A support worker sees their own file and tasks, with the rota, policies and checks for the home. A senior also sees training, supervisions and tasks for the support workers.</dd></div>
+      <div><dt>Personnel files</dt><dd>For your organisation’s managers and the Responsible Individual. Each person can open their own.</dd></div>
+      <div><dt>Restricted records</dt><dd>Disciplinary and safeguarding records about staff open to the Responsible Individual only, after the password is entered again. Every file opened from them is recorded in the audit trail.</dd></div>
+      <div><dt>Pay</dt><dd>Each person sees their own pay. The Responsible Individual sees everyone’s.</dd></div>
+    </dl>
   </div>
+</section>
 
-  <h2>Where it runs</h2>
-  <div>
-    <div class="item"><p style="margin-top:0">Staffbook runs on Vercel and Supabase, large managed platforms, and your data is stored in the UK. Alert emails go through Resend from EU infrastructure. When you leave, your data is exported to you and deleted, in the same month you leave.</p></div>
-    <div class="item"><p style="margin-top:0">The data processing agreement comes first, before any data moves: it is the opening document of onboarding, not an afterthought. The authorised sub-processor list lives in it, and if that list ever changes you hear about it in advance.</p></div>
-    <div class="item"><p style="margin-top:0">Staffbook is built in Manchester, and the person who answers a data question is the person who wrote the code. Staffbook Ltd is registered in England and Wales, company no. 17402902. ICO registration: ZC227838. The plain-English version of what is held and why is the <a href="/privacy/" style="font-weight:600;border-bottom:1px solid #0D5C45">privacy notice</a>. Data questions go to <a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a> and get answered by a person.</p></div>
+<section class="wrap part">
+  <div class="split">
+    <h2>How it is protected</h2>
+    <dl class="list">
+      <div><dt>Encrypted</dt><dd>All traffic uses HTTPS, and records and files are encrypted where they are stored. The app cannot be shown inside another website and is kept out of search engines.</dd></div>
+      <div><dt>Sign-in</dt><dd>Passwords are checked and stored by our authentication provider. Staffbook does not store them. Two-factor authentication is available on every account, and restricted records ask for the password again.</dd></div>
+      <div><dt>Files</dt><dd>Certificates and documents are in private storage. Each is opened by a link that expires after 60 seconds, and the audit trail records who opened it.</dd></div>
+      <div><dt>Audit trail</dt><dd>Entries cannot be edited or deleted by anyone, including the Responsible Individual.</dd></div>
+      <div><dt>Access is tested</dt><dd>Automated tests sign in as different organisations and different roles and try to read what they should not. They are run when the rules on who can see what are changed.</dd></div>
+      <div><dt>Keys stay on the server</dt><dd>No privileged key is sent to a browser. Scheduled jobs run only when called with a separate secret.</dd></div>
+    </dl>
   </div>
+</section>
 
-  <h2>The things providers ask first</h2>
-  <div>
-    <div class="item"><b>Can staff see each other&rsquo;s records?</b><p>No. A support worker sees their own file, their own tasks and the published rota, and can record a premises check. Everything else needs a manager login, and the sealed records need the Responsible Individual.</p></div>
-    <div class="item"><b>What happens when we leave?</b><p>You can leave any month. Your data is exported to you in files a human can read, spreadsheets and the documents themselves, and then deleted.</p></div>
-    <div class="item"><b>What does an inspector actually get?</b><p>An evidence pack: one zip for a named person or the whole home, the spreadsheets plus the certificates, with a plain README. Generating it is itself logged, so the handover is on the record too.</p></div>
-    <div class="item"><b>How long are records kept?</b><p>Schedule 4 staff records carry a fifteen-year retention duty, and that duty is the provider&rsquo;s. While you are with Staffbook, everything is held and dated. When you leave, the export is built to BE that record: plain files, complete, readable in fifteen years without us.</p></div>
-    <div class="item"><b>Do we need training?</b><p>A manager is working in it the same afternoon. Support workers get a login, see their own list, and tick things off. If anything needs explaining, that is a defect, and you tell the person who can fix it.</p></div>
+<section class="wrap part">
+  <div class="split">
+    <h2>Where it is stored, and with whom</h2>
+    <dl class="list">
+      <div><dt>In the UK</dt><dd>The database and files are stored in London by Supabase. The app runs on Vercel.</dd></div>
+      <div><dt>Email</dt><dd>Emails are sent by Resend, which keeps email contents and logs in the United States.</dd></div>
+      <div><dt>Reading a document</dt><dd>When somebody at your home chooses to have a document read for them, such as a training certificate, a CV, a receipt or a scanned supervision, that document is sent to Anthropic in the United States, which sends back what it says. Anthropic also drafts text when a user asks for it. It does not use what we send to train its models. A person checks the result before it is saved.</dd></div>
+      <div><dt>Data processing agreement</dt><dd>Signed before any of your data comes in. It lists every sub-processor. We give at least 14 days’ notice by email before one is added or replaced. A copy is available on request.</dd></div>
+      <div><dt>If something goes wrong</dt><dd>We tell you about a personal data breach without undue delay, and within 48 hours of becoming aware.</dd></div>
+    </dl>
   </div>
+</section>
 
-  <div class="ctacard" style="margin-top:44px;background:#0B3B2C;border-radius:18px;padding:30px 32px;color:#EDF1E6">
-    <p class="serif" style="font-size:22px;margin:0;line-height:1.35;color:#FBFAF5">Fifteen minutes, on a call, on a demo home with a year of records in it. If Staffbook does not obviously beat the spreadsheet you run today, keep the spreadsheet.</p>
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:18px">
-      <a href="/#book" class="hit" style="display:inline-block;background:#F6F4EC;color:#0B3B2C;font-weight:600;border-radius:999px;font-size:15px;padding:12px 24px">Book a look</a>
-      <a href="https://app.staffbook.co.uk/demo" class="hit" style="display:inline-block;color:#F6F4EC;font-weight:600;font-size:15px;border:1.5px solid rgba(246,244,236,.5);border-radius:999px;padding:10.5px 22px">Click around a demo home</a>
-      <a href="mailto:hello@staffbook.co.uk" class="hit" style="display:inline-block;color:#B9CDB9;font-weight:600;font-size:15px">Or write to hello@staffbook.co.uk</a>
-    </div>
+<section class="wrap part">
+  <div class="split">
+    <h2>Common questions</h2>
+    <dl class="list">
+      <div><dt>What does an inspector see?</dt><dd>A read-only inspection view on screen, or an evidence pack: one download with a spreadsheet of staff records and the certificates, for one person or your whole organisation. Each document in it is recorded in the audit trail.</dd></div>
+      <div><dt>How long are records kept?</dt><dd>Regulation 37 requires a home to keep the records in Schedule 4 for at least 15 years from the date of the last entry. That duty stays with the provider. When you leave, your records come to you as spreadsheets and original documents, which open without Staffbook.</dd></div>
+      <div><dt>What happens when we leave?</dt><dd>You can leave in any month. Your records are returned to you and then deleted. Backup copies expire on their normal cycle.</dd></div>
+      <div><dt>Who helps us start?</dt><dd>We show your managers round before you start. Support workers have their own login, which opens on their own tasks. Support is by email and is included.</dd></div>
+      <div><dt>Who do we ask about data protection?</dt><dd>Write to <a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a>. The <a href="/privacy/">privacy notice</a> says what is kept and why. ICO registration: ZC227838.</dd></div>
+    </dl>
   </div>
+</section>
+
+<section class="wrap end">
+  <div class="card">
+    <div><h2>See it with your own questions answered</h2><p>A demo on screen, for you and anybody you want to bring.</p></div>
+    <div class="acts"><a class="btn" href="/#book">Book a demo</a><a class="btn quiet" href="https://app.staffbook.co.uk/demo">Try the demo</a></div>
+  </div>
+</section>
 </main>
 
-<footer style="border-top:1px solid #D8D4C2">
-  <div style="max-width:760px;margin:0 auto;padding:28px clamp(20px,4vw,40px) 12px;font-size:13px;color:#6E6B57;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-    <span><b style="color:#21201A">Staffbook</b> · Compliance software for children&rsquo;s homes</span>
-    <span><a href="/" class="hit">Home</a> · <a href="/privacy/" class="hit">Privacy</a> · <a href="mailto:hello@staffbook.co.uk" class="hit">hello@staffbook.co.uk</a></span>
-  </div>
-  <div style="max-width:760px;margin:0 auto;padding:0 clamp(20px,4vw,40px) 32px;font-size:12.5px;color:#6E6B57">Staffbook Ltd, registered in England and Wales, company no. 17402902 · 82A James Carter Road, Mildenhall IP28 7DE · ICO registration: ZC227838 · UK-hosted.</div>
-</footer>
-<script data-goatcounter="https://ordane.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<footer><div class="wrap">
+  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
+  <nav aria-label="Footer"><a href="/compliance/" aria-current="page">Security</a><a href="/privacy/">Privacy</a><a href="/pack/">Free pack</a><a href="https://app.staffbook.co.uk">Sign in</a><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></nav>
+  <p>Staffbook Ltd. Registered in England and Wales, company no. 17402902. Registered office: 82A James Carter Road, Mildenhall, IP28 7DE.</p>
+</div></footer>
+<script data-goatcounter="https://ordane.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

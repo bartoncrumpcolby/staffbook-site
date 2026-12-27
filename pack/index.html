@@ -1,124 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The free staff file pack for children's homes | Staffbook</title>
-<meta name="description" content="A free training matrix that colours its own expiries, the Schedule 2 staff file checklist, the employment gap worksheet and the inspection self-audit. Free to keep, copy and share.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The free staff file pack for children’s homes | Staffbook</title>
+<meta name="description" content="A working spreadsheet for Annex A, training, supervision and DBS, with the inspection playbook, the safer recruitment checklist and a supervision record. Free.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://staffbook.co.uk/pack/">
-<meta property="og:title" content="The free staff file pack, from Staffbook">
-<meta property="og:description" content="The training matrix, the Schedule 2 checklist, the gap worksheet and the inspection self-audit. Free to keep, copy and share.">
+<meta property="og:title" content="The free staff file pack for children’s homes | Staffbook">
+<meta property="og:description" content="A working spreadsheet for Annex A, training, supervision and DBS, with the inspection playbook, the safer recruitment checklist and a supervision record. Free.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://staffbook.co.uk/pack/">
-<meta property="og:image" content="https://staffbook.co.uk/img/og.png">
+<meta property="og:image" content="https://staffbook.co.uk/img/og.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Staffbook">
+<meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="/brand/staffbook-favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="/fonts/fonts.css">
-<style>
-  *{box-sizing:border-box;margin:0}
-  body{font-family:'Instrument Sans','Helvetica Neue',sans-serif;color:#21201A;background:#F6F4EC;line-height:1.55}
-  .serif{font-family:'Newsreader',Georgia,serif;font-weight:500}
-  a{color:#0D5C45}
-  main{max-width:760px;margin:0 auto;padding:64px 24px 96px}
-  h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.02em;line-height:1.04;margin-bottom:18px}
-  .lede{font-size:18px;color:#4A4737;max-width:56ch}
-  .card{background:#FBFAF5;border:1px solid #DDD9C8;border-radius:16px;padding:26px 28px;margin-top:26px}
-  .card h2{font-size:20px;margin-bottom:6px}
-  .card p{font-size:15px;color:#4A4737;margin-bottom:14px}
-  ul{padding-left:20px;margin:0 0 16px}
-  li{font-size:15px;color:#4A4737;margin-bottom:7px}
-  .btn{display:inline-block;font:inherit;font-size:16px;font-weight:600;background:#0D5C45;color:#F6F4EC;border:none;border-radius:999px;padding:14px 26px;cursor:pointer;text-decoration:none}
-  .btn:hover{background:#0A4735}
-  .btn.ghost{background:transparent;color:#0D5C45;border:1.5px solid #0D5C45}
-  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .note{font-size:13px;color:#6E6B57;margin-top:10px}
-  .peek{width:100%;border-collapse:collapse;margin:14px 0 0;background:#fff;border:1px solid #DDD9C8;border-radius:10px;overflow:hidden;border-spacing:0}
-  .peek th{background:#0D5C45;color:#F6F4EC;text-align:left;font-size:13.5px;font-weight:600;padding:9px 14px}
-  .peek th:last-child,.peek td:last-child{text-align:center;width:6em}
-  .peek td{font-size:15px;color:#21201A;padding:10px 14px;border-top:1px solid #E6E2D3;vertical-align:top}
-  .peek td:last-child{font-weight:700;font-size:17px;background:#EEF3EC;font-variant-numeric:tabular-nums}
-  form.cap{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-  form.cap input[type=email]{font:inherit;font-size:15.5px;padding:13px 18px;border-radius:999px;border:1.5px solid #C9C4AE;background:#fff;min-width:260px}
-  form.cap input[type=email]:focus{outline:2px solid #0D5C45;outline-offset:1px;border-color:#0D5C45}
-  .hp{position:absolute;left:-9999px}
-  .foot{margin-top:56px;font-size:13px;color:#6E6B57}
-  .foot a{color:#0D5C45}
-  /* a 44px tap area around small links, without moving anything */
-  .hit{position:relative}
-  .hit::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;min-height:100%;transform:translateY(-50%)}
-  .gap-callout{border-left:3px solid #B4232A;padding:10px 16px;background:#FBF1EF;border-radius:0 10px 10px 0;font-size:15px;color:#4A4737;margin-top:18px}
-  .navbar{position:sticky;top:0;z-index:60;background:rgba(246,244,236,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(216,212,194,.55)}
-  .navin{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:14px clamp(20px,4vw,40px)}
-  .navin a{text-decoration:none}
-</style>
+<link rel="preload" href="/fonts/a/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/a/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<style>.packtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:32px 72px;align-items:end}.packtop h1{font-size:clamp(35px,3.7vw,52px)}.packtop .fine{max-width:none;font-size:14.5px;color:var(--ink-3)}@media(max-width:1000px){.packtop{grid-template-columns:minmax(0,1fr)}.packtop form{max-width:560px}}.btn[aria-disabled=true]{opacity:.6}.said{margin-top:10px}.said:empty{margin:0}.peek{width:100%;border-collapse:collapse;font-size:16px}.peek caption{padding-bottom:10px;text-align:left;font-size:14.5px;color:var(--ink-3)}.peek th{padding:10px 0;border-bottom:1px solid var(--ink);text-align:left;font-size:14.5px;font-weight:600}.peek td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}.peek :is(th,td):last-child{width:5em;padding-left:16px;text-align:right}.peek td:last-child{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.gapped{margin-top:36px}</style>
 </head>
 <body>
-<div class="navbar">
-  <nav class="navin" aria-label="Main">
-    <a href="/" class="hit" style="display:flex;align-items:center"><img src="/brand/staffbook-logo.svg" width="122" height="25" alt="Staffbook"></a>
-    <a href="/#book" class="hit" style="background:#0D5C45;color:#F6F4EC;font-weight:600;border-radius:999px;font-size:14px;padding:9px 18px">Book a look</a>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
+  <nav aria-label="Main">
+    <a class="wide" href="/compliance/">Security</a>
+    <a class="wide" href="/#questions">Questions</a>
+    <a class="in" href="https://app.staffbook.co.uk">Sign in</a>
+    <a class="btn" href="/#book">Book a demo</a>
   </nav>
-</div>
-<main>
-  <h1 class="serif">The staff file pack every children's home should already have.</h1>
-  <p class="lede">Free to keep, copy and share.</p>
+</div></header>
 
+<main id="main" tabindex="-1">
+<section class="wrap title packtop">
+  <div>
+    <h1>The free staff file pack for children’s homes</h1>
+    <p>A workbook that works out the staffing answers for Annex A, with the forms and checklists that go beside it. Free to keep, copy and share.</p>
+  </div>
+  <div><form class="field" method="post" action="https://app.staffbook.co.uk/api/pack">
+      <label for="email">Work email</label>
+      <div class="row"><input id="email" type="email" name="email" autocomplete="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" aria-describedby="notes"><button class="btn" type="submit">Email me the pack</button></div>
+      <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="said" role="status"></p>
+      <p class="fine" id="notes">With the pack you will receive up to twelve short notes, about two a week. Each has a link that stops them. <a href="/privacy/">Privacy notice</a></p>
+    </form></div>
+</section>
+
+<section class="wrap part">
+  <div class="split">
+    <h2>The workbook</h2>
+    <div>
+      <table class="peek">
+        <caption>Example answers, worked out by the workbook</caption>
+        <thead><tr><th scope="col">Annex A asks</th><th scope="col">Answer</th></tr></thead>
+        <tbody>
+          <tr><td>Number of new staff in a care role since the last full inspection</td><td>2</td></tr>
+          <tr><td>Number of staff in a care role who have left since the last full inspection</td><td>1</td></tr>
+          <tr><td>How many times have agency or other non-permanent staff been used in a care role since the full inspection?</td><td>7</td></tr>
+          <tr><td>Number of staff in a care role with a level 3 diploma or equivalent</td><td>2</td></tr>
+          <tr><td>Number of all staff with valid first-aid qualification</td><td>6</td></tr>
+        </tbody>
+      </table>
+      <p class="fine">Fill in your staff list and agency shifts, answer a few questions, and the workbook works out the numbers for Section 7, in the order of the form of 1 April 2026. <a href="/pack/annex-a-preview.jpg">See the whole tab</a></p>
+      <dl class="list gapped">
+        <div><dt>Training matrix</dt><dd>Type the date a course was done, and the cell beside it fills in the expiry and turns green, amber or red.</dd></div>
+        <div><dt>Supervision tracker</dt><dd>Shows who is overdue, the manager included.</dd></div>
+        <div><dt>DBS re-check log</dt><dd>Works out when each check is next due.</dd></div>
+        <div><dt>Staff list and agency shift log</dt><dd>The Regulation 32 status of each person, with shifts and people counted the way the form asks.</dd></div>
+        <div><dt>Governance dates</dt><dd>The statement of purpose, policies and monthly visits, each with its next due date.</dd></div>
+        <div><dt>Checklists</dt><dd>The Schedule 2 staff file, the employment gap worksheet and the inspection self-audit.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="wrap part">
+  <div class="split">
+    <h2>Also in the pack</h2>
+    <dl class="list">
+      <div><dt>The Inspection Playbook</dt><dd>The Annex A staffing numbers and how to have them ready, the staff records inspections ask to see with the regulation behind each, wording for the employment gap conversation and the reference call, and how to run your own mock inspection.</dd></div>
+      <div><dt>Supervision record</dt><dd>One for staff and one for the manager’s own supervision by the Responsible Individual, as a Word document and as a PDF.</dd></div>
+      <div><dt>Safer recruitment checklist</dt><dd>All 116 checks in 10 sections, from the application form to the manager’s sign off, one copy for each new starter. <a href="/pack/staffbook-safer-recruitment-checklist.pdf">Download the checklist (PDF)</a></dd></div>
+      <div><dt>Safer recruitment</dt><dd>Interview questions, wording for the DBS self-declaration, what goes in the file, and an induction checklist for the first month.</dd></div>
+      <div><dt>Staff room card</dt><dd>The LADO, the out of hours contacts, where each child’s missing from home plan is kept, when restraint is permitted, and each person’s training dates. Fill it in for your home.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap part">
+  <div class="split">
+    <h2>Where to start</h2>
+    <div class="words">
+      <p>Read the Start here tab. Add your staff and their course dates to the training matrix. Anything out of date shows red.</p>
+      <p><strong>What Schedule 2 says about gaps:</strong> “a full employment history, together with a satisfactory explanation of any gaps in employment, in writing.” Record what the person tells you, in their words. Where they are unsure, say so and follow it up.</p>
+      <p>The workbook opens in Excel, Google Sheets and LibreOffice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap end">
   <div class="card">
-    <h2 class="serif">What you get</h2>
-    <p><strong>The workbook.</strong> Ten tabs that do real work by themselves:</p>
-    <table class="peek" aria-label="Five of Ofsted's staffing questions, with example answers the workbook worked out">
-      <thead><tr><th scope="col">Ofsted asks</th><th scope="col">Answer</th></tr></thead>
-      <tbody>
-        <tr><td>Number of new staff in a care role since the last full inspection</td><td>2</td></tr>
-        <tr><td>Number of staff in a care role who have left since the last full inspection</td><td>1</td></tr>
-        <tr><td>How many times have agency or other non-permanent staff been used in a care role since the full inspection?</td><td>7</td></tr>
-        <tr><td>Number of staff in a care role with a level 3 diploma or equivalent</td><td>2</td></tr>
-        <tr><td>Number of all staff with valid first-aid qualification</td><td>6</td></tr>
-      </tbody>
-    </table>
-    <p class="note" style="margin:8px 0 18px">Example answers, worked out by the workbook. You type your staff list once and every staffing question on the form fills itself in. <a href="/pack/annex-a-preview.jpg" class="hit">See the whole tab</a></p>
-      <ul>
-      <li><strong>The Annex A staffing answers</strong>. Ofsted asks for exact staffing numbers on notice of a full inspection: new starters and leavers, agency shifts and agency people, part time, level 3, regulation 32, first aid, vacancies. Type your staff list once and Section 7 answers itself, question by question under the form's own numbers (form of 1 April 2026).</li>
-        <li><strong>Training matrix</strong> with instant answers. Type the date a course was done and the cell next to it fills in the expiry and turns green, amber or red by itself.</li>
-      <li><strong>Supervision tracker</strong> that flags who is overdue, including the manager.</li>
-      <li><strong>DBS re-check log</strong> that works out when each check is next due.</li>
-      <li><strong>Staff list</strong> with the regulation 32 status worked out for each person, and an <strong>agency shift log</strong> that counts shifts and people the way the form asks.</li>
-      <li><strong>Governance clocks</strong>: statement of purpose, policies, the monthly visit grid, all with next-due dates that compute themselves.</li>
-      <li><strong>The Schedule 2 staff file checklist</strong>, the <strong>employment gap worksheet</strong>, and the <strong>inspection self-audit</strong>.</li>
-    </ul>
-    <p><strong>The Inspection Playbook.</strong> Plain English: the Annex A staffing numbers and how to have them ready, the staff-side records inspections ask to see with the regulation behind each, what good looks like and what fails for each, the word-for-word script for the employment gap conversation, the reference verification call script, and how to run your own mock inspection in an hour.</p>
-      <p><strong>The supervision record.</strong> A record for staff and a record for the manager's own supervision by the RI, with room to write, as Word to type into and as PDF.</p>
-      <p><strong>The safer recruitment checklist.</strong> All 116 checks in 10 sections, from the application form to the manager&rsquo;s sign off, one copy for each new starter. <a href="/pack/staffbook-safer-recruitment-checklist.pdf" class="hit">Download the checklist (PDF)</a></p>
-      <p><strong>Safer recruitment.</strong> The interview questions and the three probes that matter, the DBS self-declaration wording you may use, what goes in the file, and the first-month induction checklist.</p>
-      <p><strong>Know it cold.</strong> No two inspections ask the same questions, but the facts a good answer uses are the same: the LADO, out of hours, where each child's missing plan is kept, when physical intervention is allowed here, your own training dates. A card to fill in for your home and pin in the staff room.</p>
-    <form class="cap" method="post" action="https://app.staffbook.co.uk/api/pack">
-      <input type="email" name="email" autocomplete="email" placeholder="manager@yourhome.co.uk" required aria-label="Work email">
-      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Email me the pack</button>
-    </form>
-    <p class="note">Opens in Excel, Google Sheets or LibreOffice. Along with the pack you get the occasional short note on keeping inspection ready; reply once to stop them forever.</p>
+    <div><h2>Staffbook keeps all of this up to date</h2><p>Training, supervisions, DBS dates and recruitment checks in one place, with what is late at the top.</p></div>
+    <div class="acts"><a class="btn" href="/#book">Book a demo</a><a class="btn quiet" href="https://app.staffbook.co.uk/demo">Try the demo</a></div>
   </div>
-
-  <div class="gap-callout">
-    <strong>The gap rule, as the regulations put it:</strong> a full employment history and a satisfactory written explanation of any gap. Record what the person tells you, in their words; where they are unsure, say so and follow it up. Never write it for them.
-  </div>
-
-  <div class="card">
-    <h2 class="serif">Where to start</h2>
-    <p>Twenty minutes, today:</p>
-    <ul>
-      <li>Open the workbook. Read the Start here tab; it takes a minute.</li>
-      <li>Put your staff names in the matrix and copy the dates from your old sheet. Watch the Expires cells colour themselves.</li>
-      <li>Find the first red cell. Book that course. Just that one.</li>
-    </ul>
-    <p>Fix the first red cell today.</p>
-    <p>It is free because every home needs it and most homes are too busy to build it.</p>
-  </div>
-
-  <p class="foot">Staffbook Ltd · <a href="/" class="hit">staffbook.co.uk</a> · <a href="/privacy/" class="hit">privacy</a></p>
+</section>
 </main>
+
+<footer><div class="wrap">
+  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
+  <nav aria-label="Footer"><a href="/compliance/">Security</a><a href="/privacy/">Privacy</a><a href="/pack/" aria-current="page">Free pack</a><a href="https://app.staffbook.co.uk">Sign in</a><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></nav>
+  <p>Staffbook Ltd. Registered in England and Wales, company no. 17402902. Registered office: 82A James Carter Road, Mildenhall, IP28 7DE.</p>
+</div></footer>
+<script>
+(() => {
+  const form = document.querySelector('.field'), send = form.querySelector('button'), said = form.querySelector('.said');
+  form.addEventListener('submit', (e) => {
+    if (send.getAttribute('aria-disabled')) return e.preventDefault();
+    if (!navigator.onLine) { e.preventDefault(); said.textContent = 'There is no connection. Try again when you are back online.'; return; }
+    send.setAttribute('aria-disabled', 'true'); send.textContent = 'Sending';
+  });
+  addEventListener('pageshow', () => { send.removeAttribute('aria-disabled'); send.textContent = 'Email me the pack'; });
+})();
+</script>
+<script data-goatcounter="https://ordane.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
