@@ -85,16 +85,23 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
 
 @media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.split>h2{position:static}.card{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){
-  :root{--gutter:20px;--gap:60px}
-  html{scroll-padding-top:76px}
-  body{font-size:16px;line-height:1.5}
-  .top .wrap{height:60px}.top .wide{display:none!important}.brand img{width:127px;height:26.4px}
-  .top nav a:not(.btn){padding:0 10px;font-size:15px}.top .btn{min-height:44px;margin-left:4px;padding:0 14px;font-size:14px}
-  .title p{margin-top:14px;font-size:17px}
-  .list>*{padding:16px 0}
-  .card{margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter));padding:44px var(--gutter);border-radius:0}
-  .field .row{flex-direction:column}.field .btn{width:100%}
-  footer{padding:36px 0 40px}footer .wrap{display:block}footer nav{display:grid;grid-template-columns:1fr 1fr;margin:14px 0 0}footer nav a{padding:0;font-size:15px}footer p{margin-top:18px;font-size:13px}
+  :root{--gutter:20px;--gap:44px}
+  html{scroll-padding-top:66px}
+  body{font-size:15px;line-height:1.5}
+  h1{font-size:clamp(26px,7.4vw,31px);line-height:1.1}h2{font-size:clamp(20px,5.4vw,23px);line-height:1.2}h3{font-size:15px}
+  .btn{min-height:44px;padding:0 16px;font-size:14.5px}.acts{gap:8px;margin-top:18px}
+  .top .wrap{height:54px}.top .wide{display:none!important}.brand img{width:112px;height:23.2px}
+  .top nav a:not(.btn){padding:0 10px;font-size:14.5px}.top .btn{position:relative;min-height:36px;margin-left:4px;padding:0 13px;font-size:13.5px}.top .btn::after{content:"";position:absolute;inset:-4px 0}
+  .title{padding-top:26px}.title p{margin-top:10px;font-size:15px}
+  .split{gap:12px}
+  .list>*{padding:12px 0}.list dt,.list h3{font-size:15px}.list dd,.list p{margin-top:3px;font-size:14.5px}.list dt+dd:only-of-type{margin-top:3px}
+  .words{font-size:15px}.words p+p,.words ul+p,.words p+ul{margin-top:11px}.words p+h3,.words ul+h3{margin-top:20px}.dots li{padding-left:17px}.dots li+li{margin-top:6px}
+  .card{margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter));padding:32px var(--gutter);gap:16px;border-radius:0}.card p{margin-top:6px}
+  .fine{margin-top:10px;font-size:13px}.end{padding-bottom:48px}
+  .field label{margin-bottom:6px}.field .row{flex-direction:column;gap:8px}.field .btn{width:100%;min-height:46px}
+  /* 16px in a box to type in: an iPhone zooms the page into anything smaller. */
+  .field input[type=email]{min-height:46px;font-size:16px}
+  footer{padding:26px 0 30px}footer .wrap{display:block}footer nav{display:grid;grid-template-columns:1fr 1fr;margin:6px 0 0}footer nav a{padding:0;font-size:14px}footer p{margin-top:10px;font-size:12.5px;line-height:1.55}
 }
 /* A phone with its text twice the size has room for half as much. */
 @media(max-width:300px){

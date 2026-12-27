@@ -477,48 +477,56 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 .quad dt{font-size:16px}.quad dd{font-size:15px}
 .ic{width:36px;height:36px;border-radius:10px;margin-bottom:12px}.ic svg{width:19px;height:19px}
 .faq summary{font-size:16px}.faq details p{font-size:15.5px}
+.example{margin-top:16px;font-size:14.5px}
 .field input[type=email],.field .btn{min-height:48px;border-radius:9px}
 @media(max-width:640px){
-  :root{--gutter:20px;--gap:80px}
-  body{font-size:16px;line-height:1.5}
-  .top .wrap{height:60px}.top .btn{min-height:38px;padding:0 14px;font-size:14px}.top nav .in{font-size:15px}
-  .brand svg{width:127px;height:26.4px}
-  .lede{padding-top:36px}
-  h1{font-size:clamp(35px,10vw,42px);line-height:1.07;letter-spacing:-.026em}
-  .lede p{margin-top:16px;font-size:17px;line-height:1.5}
-  .acts{flex-flow:row wrap;gap:10px;margin-top:24px}
-  .acts .btn,.acts .btn.quiet{flex:none;width:auto;min-height:46px;padding:0 20px;font-size:15.5px;border-radius:9px}
+  :root{--gutter:20px;--gap:54px}
+  html{scroll-padding-top:66px}
+  body{font-size:15px;line-height:1.5}
+  .top .wrap{height:54px}.top .btn{min-height:36px;padding:0 13px;font-size:13.5px}.top nav a.in:not(.btn){font-size:14.5px}
+  .brand svg{width:112px;height:23.2px}
+  .lede{padding-top:22px}
+  h1{font-size:clamp(27px,8vw,34px);line-height:1.1;letter-spacing:-.024em}
+  .lede p{margin-top:10px;font-size:15px;line-height:1.5}
+  .acts{flex-flow:row wrap;gap:8px;margin-top:18px}
+  .acts .btn,.acts .btn.quiet{flex:none;width:auto;min-height:44px;padding:0 16px;font-size:14.5px;border-radius:9px}
   .acts .btn.quiet{box-shadow:inset 0 0 0 1px var(--line)}
-  .win{margin-top:44px;padding:24px var(--gutter) 36px;gap:12px}
+  .win{margin-top:28px;padding:14px var(--gutter) 24px;gap:10px}
   .tabs{grid-auto-rows:minmax(44px,auto);padding:3px;border-radius:10px}.tabs::before{inset:3px auto 3px 3px;width:calc((100% - 6px)/3);border-radius:8px}
-  .tab{min-height:0}.tab b{font-size:13.5px}
-  .stage{border-radius:14px}
-  .phead{padding:15px 16px 13px;gap:11px}.phead .av{width:34px;height:34px;font-size:12px}
-  .phead h2{font-size:16.5px}.phead p{font-size:13px;margin-top:0}
-  .row summary,.course summary{min-height:58px;padding:9px 12px 9px 16px;gap:10px}
-  .what b{font-size:14.5px}.what span{font-size:13px;margin-top:0}
-  .st{font-size:13px}
-  .js .sheet{padding:12px 16px 16px;border-radius:14px 14px 0 0}.js .sheet .btn{min-height:44px;margin-top:14px;font-size:14.5px;border-radius:9px}
-  .facts{font-size:14px}.facts div{padding:10px 0}
-  .h2,.say{font-size:28px;line-height:1.16}
-  .pack{margin-top:12px;font-size:16px}
-  .folder{margin-top:32px;padding-top:14px}.paper{border-radius:14px}
-  .p3,.p2{inset:0 22px auto}.p2{inset:7px 11px auto}
-  .p1{padding:18px 18px 6px;box-shadow:0 0 0 1px rgba(23,32,28,.08),0 22px 40px -28px rgba(16,48,36,.3)}
-  .ft{font-size:21px}.fs{margin-top:2px;font-size:13px}
-  .p1 ul{margin-top:12px}.p1 li{min-height:46px;gap:10px;font-size:14.5px}.p1 li span{font-size:13px}.p1 li svg{width:20px;height:20px;padding:3px}
-  .line{margin-top:24px}.line b{font-size:16px}.line p{font-size:15px}
-  .quad{margin-top:24px}.quad>div{grid-template-columns:36px 1fr;gap:0 14px;padding:15px 0}
-  .quad dt{font-size:16px}.quad dd{margin-top:1px;font-size:15px}
-  .soon{padding:52px var(--gutter) 48px}.soon .foot{margin-top:12px;gap:10px}.soon .soft,.card .soft{font-size:16px;margin-top:10px}
-  .faq{margin-top:20px}.faq summary{min-height:58px;padding:12px 0;font-size:16px}.faq details p{font-size:15px;padding-bottom:18px}
-  .card{padding:52px var(--gutter);gap:24px}
-  .field input[type=email]{min-height:48px;border-radius:9px;font-size:16px}.field .btn{min-height:48px;border-radius:9px;font-size:15.5px;margin-top:10px}
-  footer{padding:36px 0 40px}footer nav{margin-top:14px}footer nav a{min-height:44px;font-size:15px}footer p{margin-top:18px;font-size:13px}
+  .tab{min-height:0}.tab b{font-size:13px}
+  .stage{border-radius:12px}
+  .phead{padding:11px 14px 10px;gap:10px}.phead .av{width:30px;height:30px;font-size:11px}
+  .phead h2{font-size:15px}.phead p{font-size:12.5px;margin-top:0}
+  .row summary,.course summary{min-height:50px;padding:6px 11px 6px 14px;gap:10px}
+  .what b{font-size:13.5px}.what span{font-size:12.5px;margin-top:0}
+  .st{font-size:12.5px}
+  .js .sheet{padding:10px 14px 14px;border-radius:12px 12px 0 0}.js .sheet h3{font-size:16px}.js .sheet .btn{min-height:44px;margin-top:12px;font-size:14px;border-radius:9px}
+  .facts{font-size:13.5px}.facts div{padding:8px 0}
+  .h2,.say{font-size:clamp(21px,5.9vw,25px);line-height:1.18}
+  .pack{margin-top:8px;font-size:15px}
+  .folder{margin-top:22px;padding-top:12px}.paper{border-radius:12px}
+  .p3,.p2{inset:0 20px auto}.p2{inset:6px 10px auto}
+  .p1{padding:14px 15px 4px;box-shadow:0 0 0 1px rgba(23,32,28,.08),0 20px 34px -26px rgba(16,48,36,.3)}
+  .ft{font-size:18px}.fs{margin-top:1px;font-size:12.5px}
+  .p1 ul{margin-top:9px}.p1 li{min-height:39px;gap:9px;font-size:13.5px}.p1 li span{font-size:12.5px}.p1 li svg{width:18px;height:18px;padding:3px}
+  .line{margin-top:20px}.line b{font-size:15px}.line p{font-size:14px}
+  .quad{margin-top:16px}.quad>div{grid-template-columns:32px 1fr;gap:0 12px;padding:11px 0}
+  .ic{width:32px;height:32px;border-radius:9px}.ic svg{width:17px;height:17px}
+  .quad dt{font-size:15px}.quad dd{margin-top:0;font-size:14px}
+  .safe .go{margin-top:4px}
+  .soon{padding:34px var(--gutter) 28px}.soon .foot{margin-top:6px;gap:4px}.soon .soft,.card .soft{font-size:15px;margin-top:6px}
+  .faq{margin-top:14px}.faq summary{min-height:48px;padding:8px 0;font-size:15px}.faq summary svg{width:16px;height:16px}.faq details p{font-size:14.5px;padding-bottom:14px}
+  .card{padding:34px var(--gutter);gap:18px}
+  .field label{margin-bottom:6px}
+  /* 16px in a box to type in: an iPhone zooms the page into anything smaller. */
+  .field input[type=email]{min-height:46px;border-radius:9px;font-size:16px}.field .btn{min-height:46px;border-radius:9px;font-size:14.5px;margin-top:8px}
+  .or{margin-top:8px;font-size:15px}
+  .example{margin-top:10px;font-size:13px}
+  footer{padding:26px 0 30px}footer nav{margin-top:6px}footer nav a{min-height:44px;font-size:14px}footer p{margin-top:10px;font-size:12.5px;line-height:1.55}
 }
 
 /* ================= After the audit of 27 December ================= */
-.example{margin-top:16px;font-size:14.5px;color:var(--ink-3)}
+.example{color:var(--ink-3)}
 .btn[aria-disabled=true]{opacity:.6}
 .top .btn{position:relative}.top .btn::after{content:"";position:absolute;inset:-4px 0}
 .quad dd,.soon .soft{text-wrap:pretty}
