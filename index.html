@@ -84,7 +84,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88p
 body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 h1,h2,h3,p,dl,dd,ul,ol{margin:0}
 ul,ol{padding:0;list-style:none}
-h1,.h2,.say{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h1,.h2{font-family:var(--serif);font-weight:400;text-wrap:balance}
 p{text-wrap:pretty}
 a{color:var(--green)}
 svg{display:block;flex:none}
@@ -256,13 +256,6 @@ html:not(.js) .win{grid-template-columns:minmax(0,1fr)}html:not(.js) .rail{paddi
 .quad dd{margin-top:3px;color:var(--ink-2);font-size:16.5px;line-height:1.5}
 .safe .go{margin-top:20px}
 
-/* ---------- Coming soon ---------- */
-.soon{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:var(--gap);padding:clamp(44px,5.4vw,80px) 0}
-.say{font-size:clamp(30px,4.1vw,56px);line-height:1.12;letter-spacing:-.022em;max-width:24em;text-wrap:pretty}
-.say em{display:block;font-style:normal;color:var(--green)}
-.soon .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 48px;margin-top:26px}
-.soon .soft{font-size:18.5px;max-width:35em}
-
 /* ---------- Questions ---------- */
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
@@ -286,8 +279,6 @@ address span{display:block;color:var(--ink-2);font-size:16.5px}address a{display
 .said{margin-top:12px}.said:empty{margin:0}
 .or{margin-top:14px;font-size:16.5px;color:var(--ink-2)}
 .or a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px;text-decoration-thickness:1px}
-.news{display:none}
-.card:target .news{display:block}.card:target span.news{display:inline}.card:target .demo{display:none}
 
 /* ---------- Footer ---------- */
 footer{border-top:1px solid var(--line);padding:30px 0 40px}
@@ -329,7 +320,7 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
   h1{font-size:clamp(39px,11.3vw,50px);line-height:1.02}
   .lede p{font-size:17px;line-height:1.45}
   .acts{margin-top:16px}.acts .btn{flex:1;padding:0 10px}
-  .soft,.split .soft,.soon .soft,.card .soft{font-size:17px;margin-top:12px}
+  .soft,.split .soft,.card .soft{font-size:17px;margin-top:12px}
   .win{margin:18px -10px 0;border-radius:20px;padding:6px;gap:6px}
   .tab b{font-size:15px}
   .phead{min-height:70px;padding:10px 14px 10px 16px;gap:10px}
@@ -355,7 +346,6 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
   .js .sheet .bar1{margin-bottom:4px}
   .facts div{padding:11px 0}
   .line{grid-template-columns:minmax(0,1fr);margin-top:26px}
-  .soon{padding:36px 0 30px}.say{font-size:29px}
   .line p{max-width:none}
   .line li{padding:0 0 22px 50px;min-height:80px}
   .line li:last-child{padding-bottom:0;min-height:64px}
@@ -366,7 +356,6 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
   .trail{border-radius:16px}.trail li:last-child{display:none}.trail p{padding:13px 16px}.trail li{grid-template-columns:minmax(0,1fr);gap:0;padding:11px 16px}.trail time{font-size:14px}
   .quad{gap:18px 20px;margin-top:22px}.quad dt{font-size:17px}.quad dd{font-size:16px;line-height:1.42}
   .safe .go{margin-top:12px}
-  .soon .foot{margin-top:4px;gap:6px}
   .faq summary{min-height:60px;font-size:17.5px;padding:10px 0}.faq details p{padding:0 28px 18px 0}
   .card{margin:0 -10px;border-radius:22px;padding:28px 22px 18px;gap:20px}
   address{margin-top:14px;padding-top:6px}.or{margin-top:8px}
@@ -427,9 +416,6 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
   .quad>div:nth-child(4),.quad>div:nth-child(6){display:none}
   .quad dt{font-size:18.5px;letter-spacing:-.01em}.quad dd{margin-top:6px;font-size:17px;line-height:1.5}
   .safe .go{margin-top:8px}
-  .soon{margin:var(--gap) calc(-1*var(--gutter)) 0;padding:72px var(--gutter) 64px;background:var(--band);border:0}
-  .say{font-size:34px;line-height:1.14}.say em{display:none}
-  .soon .foot{margin-top:18px;gap:14px}.soon .soft{font-size:18px}
   .faq{margin-top:32px}.faq summary{min-height:76px;font-size:18px;padding:18px 0}.faq details p{padding:0 24px 26px 0}
   .book{padding-bottom:0}
   .card{margin:0 calc(-1*var(--gutter));padding:72px var(--gutter);border-radius:0;box-shadow:none;background:var(--band);gap:36px}
@@ -468,10 +454,10 @@ footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
 /* ================= The usual size (22 Dec): measured against nine company sites, phone h1 about 40, h2 28, text 16, buttons 44 to 48 ================= */
 :root{--gap:clamp(72px,7.2vw,104px)}
 h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
-.h2,.say{font-size:clamp(28px,3vw,42px);line-height:1.12;letter-spacing:-.018em}
+.h2{font-size:clamp(28px,3vw,42px);line-height:1.12;letter-spacing:-.018em}
 .btn{min-height:46px;padding:0 21px;border-radius:9px;font-size:15.5px}
 .top .btn{min-height:40px;padding:0 16px;border-radius:8px;font-size:14.5px}
-.lede p,.split .soft,.soon .soft,.card .soft,.pack{font-size:17px}
+.lede p,.split .soft,.card .soft,.pack{font-size:17px}
 .line b{font-size:16.5px}.line p{font-size:15.5px}
 .lines dt{font-size:22px}.lines dd{font-size:15.5px}
 .quad dt{font-size:16px}.quad dd{font-size:15px}
@@ -502,7 +488,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   .st{font-size:12.5px}
   .js .sheet{padding:10px 14px 14px;border-radius:12px 12px 0 0}.js .sheet h3{font-size:16px}.js .sheet .btn{min-height:44px;margin-top:12px;font-size:14px;border-radius:9px}
   .facts{font-size:13.5px}.facts div{padding:8px 0}
-  .h2,.say{font-size:clamp(21px,5.9vw,25px);line-height:1.18}
+  .h2{font-size:clamp(21px,5.9vw,25px);line-height:1.18}
   .pack{margin-top:8px;font-size:15px}
   .folder{margin-top:22px;padding-top:12px}.paper{border-radius:12px}
   .p3,.p2{inset:0 20px auto}.p2{inset:6px 10px auto}
@@ -514,7 +500,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   .ic{width:32px;height:32px;border-radius:9px}.ic svg{width:17px;height:17px}
   .quad dt{font-size:15px}.quad dd{margin-top:0;font-size:14px}
   .safe .go{margin-top:4px}
-  .soon{padding:34px var(--gutter) 28px}.soon .foot{margin-top:6px;gap:4px}.soon .soft,.card .soft{font-size:15px;margin-top:6px}
+  .card .soft{font-size:15px;margin-top:6px}
   .faq{margin-top:14px}.faq summary{min-height:48px;padding:8px 0;font-size:15px}.faq summary svg{width:16px;height:16px}.faq details p{font-size:14.5px;padding-bottom:14px}
   .card{padding:34px var(--gutter);gap:18px}
   .field label{margin-bottom:6px}
@@ -529,11 +515,11 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 .example{color:var(--ink-3)}
 .btn[aria-disabled=true]{opacity:.6}
 .top .btn{position:relative}.top .btn::after{content:"";position:absolute;inset:-4px 0}
-.quad dd,.soon .soft{text-wrap:pretty}
+.quad dd{text-wrap:pretty}
 /* A phone with its text twice the size has room for half as much. */
 @media(max-width:300px){
   :root{--gutter:14px}
-  h1{font-size:26px}.h2,.say{font-size:23px}
+  h1{font-size:26px}.h2{font-size:23px}
   .top{position:static}.top .wrap{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.top nav{margin:0 0 0 -10px}
   .btn{white-space:normal;text-align:center;line-height:1.2}
   .tabs{grid-template-columns:minmax(0,1fr)}.tabs::before{display:none}.tab[aria-selected=true]{background:#fff}
@@ -750,12 +736,6 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   </div>
 </section>
 
-<section class="wrap"><div class="soon">
-  <h2 class="say">Children’s records and <span class="nb">ready-made</span> forms are coming soon.</h2>
-  <div class="foot"><p class="soft">The staff side is ready to use now, on its own or beside the care system you have.</p>
-  <a class="go" href="#tell-me">Tell me when it is ready <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-</div></section>
-
 <section class="sec wrap" id="questions">
   <div class="split">
     <h2 class="h2">Common questions</h2>
@@ -764,7 +744,7 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
       <details><summary>Does it work for a group?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Yes. All your homes are in one account, and the Responsible Individual sees every home.</p></details>
       <details><summary>What else does it cover?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Rotas, policies, the home’s checks, petty cash and complaints are included, beside staff files, training, supervisions and safer recruitment.</p></details>
       <details><summary>How do our spreadsheets get in?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Send us your staff list, training records and supervision dates. We help you bring them in, and you check them before they count.</p></details>
-      <details><summary>Can we keep our care system?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Yes. The staff side works on its own, beside the system you use now. You choose if and when to add children’s records.</p></details>
+      <details><summary>Can we keep our care system?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>Yes. Staffbook works beside the system you use now.</p></details>
       <details><summary>Can staff see each other’s records?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>No. A support worker sees their own file and tasks, with the rota, policies and checks for the home. A senior also sees training, supervisions and tasks for the support workers. Personnel files are for managers and the Responsible Individual.</p></details>
       <details><summary>What is the contract?<svg aria-hidden="true"><use href="#down"/></svg></summary><p>It runs month to month, with no minimum term. You can cancel in any month, and we return your records to you before they are deleted.</p></details>
     </div>
@@ -774,9 +754,8 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 <section class="sec wrap book" id="book"><span id="cta"></span>
   <div class="card" id="tell-me">
     <div>
-      <h2 class="h2"><span class="demo">See it for yourself</span><span class="news">Hear when it is ready</span></h2>
-      <p class="soft demo">We reply by email to arrange a time. The demo is on screen, and your colleagues are welcome.</p>
-      <p class="soft news">We will write to you when children’s records are ready to use.</p>
+      <h2 class="h2">See it for yourself</h2>
+      <p class="soft">We reply by email to arrange a time. The demo is on screen, and your colleagues are welcome.</p>
       <address><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></address>
     </div>
     <div>
@@ -785,11 +764,10 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
         <input id="email" type="email" name="email" autocomplete="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
         <input type="hidden" name="topic" value="demo">
         <input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" type="submit"><span class="demo">Book a demo</span><span class="news">Tell me when it is ready</span></button>
+        <button class="btn" type="submit">Book a demo</button>
         <p class="said" role="status"></p>
       </form>
-      <p class="or demo">Or <a href="https://app.staffbook.co.uk/demo">try the demo</a> now. No sign-up.</p>
-      <p class="or news">Or <a href="#book">book a demo</a> of the staff side.</p>
+      <p class="or">Or <a href="https://app.staffbook.co.uk/demo">try the demo</a> now. No sign-up.</p>
     </div>
   </div>
 </section>
@@ -881,8 +859,6 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
 
   /* The form */
   const form = $('.field');
-  const topic = () => { form.elements.topic.value = location.hash === '#tell-me' ? 'children’s records' : 'demo'; };
-  topic(); addEventListener('hashchange', topic);
   const said = $('.said', form), send = $('button', form), label = [...send.childNodes];
   const say = (text, href, words) => {
     said.textContent = text;
@@ -893,19 +869,18 @@ h1{font-size:clamp(40px,4.5vw,66px);line-height:1.03}
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (send.getAttribute('aria-disabled')) return;
-    const email = form.elements.email.value, about = form.elements.topic.value;
+    const email = form.elements.email.value;
     send.setAttribute('aria-disabled', 'true'); send.textContent = 'Sending'; say('');
     let ok = false, wrong = false;
     try {
       const stop = new AbortController(), late = setTimeout(() => stop.abort(), 15000);
-      const res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, topic: about, company: form.elements.company.value }), signal: stop.signal });
+      const res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, topic: 'demo', company: form.elements.company.value }), signal: stop.signal });
       clearTimeout(late); ok = res.ok; wrong = res.status === 400;
     } catch {}
     send.removeAttribute('aria-disabled'); send.replaceChildren(...label);
     if (wrong) { form.elements.email.focus(); return say('Check the email address, then try again.'); }
-    if (!ok) return say('That did not send. Write to', 'mailto:hello@staffbook.co.uk?subject=' + encodeURIComponent(about === 'demo' ? 'Book a demo' : 'Children’s records'), 'hello@staffbook.co.uk');
-    form.reset(); topic();
-    if (about !== 'demo') return say('Thank you. We will email you when it is ready.');
+    if (!ok) return say('That did not send. Write to', 'mailto:hello@staffbook.co.uk?subject=' + encodeURIComponent('Book a demo'), 'hello@staffbook.co.uk');
+    form.reset();
     say('Thank you. We will reply to ' + email + ' to arrange a time.');
   });
 
