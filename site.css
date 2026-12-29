@@ -1,11 +1,11 @@
 /* Every page but the home page, which carries its own. The same type, colours, head and foot. */
-@font-face{font-family:"Newsreader";font-weight:400 500;font-display:swap;src:url(/fonts/a/newsreader.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400 900;font-display:swap;src:url(/fonts/a/schibsted-grotesk.woff2) format("woff2")}
 @font-face{font-family:"Instrument Sans";font-weight:400 700;font-display:swap;src:url(/fonts/a/instrument-sans.woff2) format("woff2")}
 :root{
   --ground:#FFF;--band:#F5F7F3;--line:#E3E7DF;
   --ink:#17201C;--ink-2:#46514B;--ink-3:#59645E;
   --green:#0D5C45;--green-deep:#0A4735;--green-wash:#E3EEE7;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --display:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
   --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --gutter:clamp(20px,5vw,72px);--gap:clamp(56px,6vw,88px);
 }
@@ -14,9 +14,9 @@ html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 h1,h2,h3,p,dl,dd,ul,ol,figure{margin:0}
 ul,ol{padding:0;list-style:none}
-h1,h2{font-family:var(--serif);font-weight:400;text-wrap:balance}
-h1{font-size:clamp(35px,4.1vw,58px);line-height:1.06;letter-spacing:-.026em;max-width:15em}
-h2{font-size:clamp(26px,2.6vw,36px);line-height:1.14;letter-spacing:-.016em}
+h1,h2{font-family:var(--display);font-weight:640;text-wrap:balance}
+h1{font-size:clamp(35px,4.1vw,58px);line-height:1.02;letter-spacing:-.042em;max-width:15em}
+h2{font-size:clamp(26px,2.6vw,36px);line-height:1.1;letter-spacing:-.032em}
 h3{font-size:17px;font-weight:600;line-height:1.35}
 p{text-wrap:pretty}
 a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
@@ -29,19 +29,19 @@ button{font:inherit;color:inherit}
 .skip{position:absolute;left:-9999px;top:8px;z-index:30;padding:12px 18px;border-radius:9px;background:var(--green);color:#fff}
 .skip:focus{left:var(--gutter)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 21px;border:0;border-radius:9px;background:var(--green);color:#fff;font:600 15.5px/1 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .16s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:12px;background:var(--green);color:#fff;font:600 15.5px/1 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .16s}
 .btn.quiet{background:none;color:var(--green);box-shadow:inset 0 0 0 1px #C6CDC3}
 @media(hover:hover){.btn:hover{background:var(--green-deep)}.btn.quiet:hover{background:#F8F9F5}}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 
 .top{position:sticky;top:0;z-index:20;background:var(--ground);border-bottom:1px solid var(--line)}
-.top .wrap{height:76px;display:flex;align-items:center}
+.top .wrap{height:64px;max-width:calc(1480px + 2*var(--gutter));display:flex;align-items:center}
 .brand{display:inline-flex;align-items:center;min-height:44px}
-.brand img{width:145px;height:30px}
+.brand img{width:125px;height:25.9px}
 .top nav{margin-left:auto;display:flex;align-items:center}
-.top nav a:not(.btn){display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:9px;color:var(--ink-2);font-size:16px;font-weight:500;text-decoration:none}
-.top nav a[aria-current]{color:var(--ink)}
-.top .btn{min-height:40px;margin-left:12px;padding:0 16px;border-radius:8px;font-size:14.5px}
+.top nav a:not(.btn){display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:9px;color:var(--ink);font-size:16px;font-weight:500;text-decoration:none}
+.top nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:var(--green)}
+.top .btn{min-height:40px;margin-left:12px;padding:0 17px;border-radius:10px;font-size:15.5px}
 @media(hover:hover){.top nav a:not(.btn):hover{color:var(--ink);background:#F1F3EE}}
 
 .title{padding-top:clamp(40px,5.4vw,80px)}
@@ -83,6 +83,7 @@ footer nav a{display:flex;align-items:center;min-height:44px;padding:0 11px;colo
 @media(hover:hover){footer nav a:hover{color:var(--ink);text-decoration:underline}}
 footer p{flex:1 0 100%;margin-top:10px;font-size:14.5px;color:var(--ink-3)}
 
+@media(max-width:940px){.top .wide{display:none!important}}
 @media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.split>h2{position:static}.card{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){
   :root{--gutter:20px;--gap:44px}

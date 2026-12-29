@@ -11,7 +11,7 @@
 <meta property="og:description" content="What Staffbook keeps, who can see it, how it is protected and where it is stored.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://staffbook.co.uk/compliance/">
-<meta property="og:image" content="https://staffbook.co.uk/img/og.png?v=2">
+<meta property="og:image" content="https://staffbook.co.uk/img/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Staffbook">
@@ -21,15 +21,18 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<link rel="preload" href="/fonts/a/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/a/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/a/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
+  <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="125" height="26"></a>
   <nav aria-label="Main">
+    <a class="wide" href="/#care">Care</a>
+    <a class="wide" href="/#inspection">Inspection</a>
+    <a class="wide" href="/#staff">Staff</a>
     <a class="wide" href="/compliance/" aria-current="page">Security</a>
     <a class="wide" href="/#questions">Questions</a>
     <a class="in" href="https://app.staffbook.co.uk">Sign in</a>
@@ -49,7 +52,7 @@
     <dl class="list">
       <div><dt>Staff and home records</dt><dd>Training, DBS renewals, safer recruitment, supervisions, rotas, the home’s checks, policies, complaints, Regulation 44 and 45 records, tasks and the audit trail.</dd></div>
       <div><dt>DBS</dt><dd>The certificate number, dates and status. Staffbook does not keep the certificate or what it says.</dd></div>
-      <div><dt>Children’s records</dt><dd>There are no care records in Staffbook. The one thing that relates to a child is a home’s own money pot for a young person, which is named by initials only.</dd></div>
+      <div><dt>Young people’s records</dt><dd>Name, date of birth, legal status and placing authority. Daily logs, incidents, safeguarding concerns, missing from home, medicines, plans, health, education, family time, complaints and the chronology. The documents your home adds, and a signature for a medicine where your home asks for one. We keep them for a home only once our data processing agreement and an impact assessment cover them, and none before then. A young person’s money pot is named by initials only.</dd></div>
     </dl>
   </div>
 </section>
@@ -60,6 +63,7 @@
     <dl class="list">
       <div><dt>Your organisation is separate</dt><dd>Each organisation’s records are separated in the database itself, not only on the screen. No organisation can read another’s.</dd></div>
       <div><dt>Support workers and seniors</dt><dd>A support worker sees their own file and tasks, with the rota, policies and checks for the home. A senior also sees training, supervisions and tasks for the support workers.</dd></div>
+      <div><dt>Young people’s records</dt><dd>For the Responsible Individual and your managers, and for the seniors and support workers at the home where the young person lives. A named member of staff can be kept off one young person’s record. Each time a record is opened, Staffbook writes down who opened it and when.</dd></div>
       <div><dt>Personnel files</dt><dd>For your organisation’s managers and the Responsible Individual. Each person can open their own.</dd></div>
       <div><dt>Restricted records</dt><dd>Disciplinary and safeguarding records about staff open to the Responsible Individual only, after the password is entered again. Every file opened from them is recorded in the audit trail.</dd></div>
       <div><dt>Pay</dt><dd>Each person sees their own pay. The Responsible Individual sees everyone’s.</dd></div>
@@ -87,7 +91,7 @@
     <dl class="list">
       <div><dt>In the UK</dt><dd>The database and files are stored in London by Supabase. The app runs on Vercel.</dd></div>
       <div><dt>Email</dt><dd>Emails are sent by Resend, which keeps email contents and logs in the United States.</dd></div>
-      <div><dt>Reading a document</dt><dd>When somebody at your home chooses to have a document read for them, such as a training certificate, a CV, a receipt or a scanned supervision, or to have some wording drafted, what is needed is sent to a service in the United States that does it for us, on our instructions. A person checks the result before it is saved. The service is named in our data processing agreement.</dd></div>
+      <div><dt>Reading a document</dt><dd>When somebody at your home chooses to have a document read for them, such as a training certificate, a CV, a receipt or a scanned supervision, or to have some wording drafted, what is needed is sent to a service in the United States that does it for us, on our instructions. A person checks the result before it is saved. No young person’s record is sent to it. The service is named in our data processing agreement.</dd></div>
       <div><dt>Data processing agreement</dt><dd>Signed before any of your data comes in. It lists every sub-processor. We give at least 14 days’ notice by email before one is added or replaced. A copy is available on request.</dd></div>
       <div><dt>If something goes wrong</dt><dd>We tell you about a personal data breach without undue delay, and within 48 hours of becoming aware.</dd></div>
     </dl>
@@ -99,8 +103,8 @@
     <h2>Common questions</h2>
     <dl class="list">
       <div><dt>What does an inspector see?</dt><dd>A read-only inspection view on screen, or an evidence pack: one download with a spreadsheet of staff records and the certificates, for one person or your whole organisation. Each document in it is recorded in the audit trail.</dd></div>
-      <div><dt>How long are records kept?</dt><dd>Regulation 37 requires a home to keep the records in Schedule 4 for at least 15 years from the date of the last entry. That duty stays with the provider. When you leave, your records come to you as spreadsheets and original documents, which open without Staffbook.</dd></div>
-      <div><dt>What happens when we leave?</dt><dd>You can leave in any month. Your records are returned to you and then deleted. Backup copies expire on their normal cycle.</dd></div>
+      <div><dt>How long are records kept?</dt><dd>Regulation 37 requires a home to keep the records in Schedule 4 for at least 15 years from the date of the last entry. Regulation 36 requires a child’s case records to be kept, in most cases, for 75 years from their date of birth. That duty stays with the provider. When you leave, your records come to you as spreadsheets and original documents, which open without Staffbook.</dd></div>
+      <div><dt>What happens when we leave?</dt><dd>You can leave at any time. Your records are returned to you. Our copy of your staff records is deleted once you confirm in writing that you have them. A young person’s record is kept until it is with whoever the law says must keep it, which we agree with you in writing. Backup copies expire on their normal cycle.</dd></div>
       <div><dt>Who helps us start?</dt><dd>We show your managers round before you start. Support workers have their own login, which opens on their own tasks. Support is by email and is included.</dd></div>
       <div><dt>Who do we ask about data protection?</dt><dd>Write to <a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a>. The <a href="/privacy/">privacy notice</a> says what is kept and why. ICO registration: ZC227838.</dd></div>
     </dl>
@@ -110,14 +114,14 @@
 <section class="wrap end">
   <div class="card">
     <div><h2>See it with your own questions answered</h2><p>A demo on screen, for you and anybody you want to bring.</p></div>
-    <div class="acts"><a class="btn" href="/#book">Book a demo</a><a class="btn quiet" href="https://app.staffbook.co.uk/demo">Try the demo</a></div>
+    <div class="acts"><a class="btn" href="/#book">Book a demo</a><a class="btn quiet" href="https://app.staffbook.co.uk/demo">Try our staff files demo</a></div>
   </div>
 </section>
 </main>
 
 <footer><div class="wrap">
   <a class="brand" href="/" aria-label="Staffbook, home page"><img src="/brand/staffbook-logo.svg" alt="" width="145" height="30"></a>
-  <nav aria-label="Footer"><a href="/compliance/" aria-current="page">Security</a><a href="/privacy/">Privacy</a><a href="/pack/">Free pack</a><a href="https://app.staffbook.co.uk">Sign in</a><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></nav>
+  <nav aria-label="Footer"><a href="/compliance/" aria-current="page">Security</a><a href="/privacy/">Privacy</a><a href="https://app.staffbook.co.uk">Sign in</a><a href="mailto:hello@staffbook.co.uk">hello@staffbook.co.uk</a></nav>
   <p>Staffbook Ltd. Registered in England and Wales, company no. 17402902. Registered office: 82A James Carter Road, Mildenhall, IP28 7DE.</p>
 </div></footer>
 <script data-goatcounter="https://ordane.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
